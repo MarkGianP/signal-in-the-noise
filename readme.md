@@ -21,3 +21,13 @@ The logic is simple:
 2.  **AI Accuracy:** The LLMs are assumed to follow the strict JSON output schema when prompted with `temperature=0.0`.
 3.  **Manipulation:** The sanitizer assumes that prompt injections follow common heuristic patterns (e.g., "system prompt", "ignore").
 4.  **Disclaimer:** This is a simulated paper portfolio for educational purposes and does not constitute financial advice.
+
+## How We Meet The 8 Requirements
+1. **Researches:** Fetches live Yahoo Finance data and raw news.
+2. **Debates:** Uses Groq LLMs for a Bull vs Bear debate.
+3. **Commits to a forecast:** Judge outputs a strict JSON probability.
+4. **Cites everything:** Every claim links to "Yahoo Finance" or "News Feed".
+5. **Rejects manipulation:** The Sanitizer blocks prompt injections.
+6. **Manages risk:** Uses Kelly Criterion for paper portfolio sizing.
+7. **Explains simply:** Clear Streamlit UI and Judge reasoning.
+8. **Stays within guardrails:** Prominent financial advice disclaimer.
